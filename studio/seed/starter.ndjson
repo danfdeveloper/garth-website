@@ -1,0 +1,5 @@
+{"_id":"category-sports","_type":"category","name":"Sports","kind":"photo","orderRank":"0|100000:"}
+{"_id":"category-interviews","_type":"category","name":"Interview videography","kind":"video","orderRank":"0|200000:"}
+{"_id":"category-film","_type":"category","name":"Film","kind":"video","orderRank":"0|300000:"}
+{"_id":"category-music-videos","_type":"category","name":"Music videos","kind":"video","orderRank":"0|400000:"}
+{"_id":"siteSettings","_type":"siteSettings","tagline":"Sports photography & film","aboutHeading":"Hi, I’m Garth"}
