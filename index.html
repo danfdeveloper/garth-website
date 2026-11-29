@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Garth Betts — Sports Photography & Film</title>
+  <meta name="description" content="[Placeholder] Garth Betts shoots sports photography, interviews, short film and music videos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply saved theme before paint to avoid a flash.
+    try { const t = localStorage.getItem('gb-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    // Hide placeholder text while real content loads from Sanity (see SANITY in script.js).
+    document.documentElement.classList.add('cms-loading');
+    setTimeout(() => document.documentElement.classList.remove('cms-loading'), 4000); // never hide text for long
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="#top">Garth Betts</a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#words">Kind words</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="lights" id="lights" type="button" aria-pressed="false" title="Toggle darkroom">
+      <span class="lights-dot" aria-hidden="true"></span><span class="lights-label">Lights off</span>
+    </button>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="meta" data-cms="tagline">Sports photography &amp; film · [City, Region]</p>
+        <h1 class="hero-name">Garth<br><span class="indent">Betts</span></h1>
+        <p class="hero-lede" data-cms="statement">[A one-line statement about how Garth sees things. For example: “I photograph people when they forget the camera is there”]</p>
+        <div class="hero-actions">
+          <a class="btn" href="#work">See the work</a>
+          <a class="link-arrow" href="#contact">Book a shoot <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <!-- Filled from Sanity (Site settings → Main photo) -->
+      <figure class="frame hero-frame" style="--ar:4/5" data-cms="heroImage">
+        <div class="ph"><span>Hero photograph · 4:5</span></div>
+        <figcaption class="frame-no">00A · [Title, year]</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ WORK INDEX ============ -->
+    <section class="work" id="work">
+      <header class="section-head">
+        <p class="meta">Index</p>
+        <h2>Selected work</h2>
+        <p class="section-note" data-cms="workIntro">[A sentence or two introducing the portfolio: what kind of work, who it’s for.]</p>
+      </header>
+
+      <ol class="index" id="index">
+        <!-- Rows are built from the WORK list in script.js -->
+      </ol>
+
+      <div class="filters" id="filters" role="toolbar" aria-label="Filter gallery">
+        <!-- Filter buttons are built in script.js -->
+      </div>
+
+      <div class="gallery" id="gallery" aria-live="polite">
+        <!-- Gallery frames are built from the WORK list in script.js -->
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="about-portrait">
+        <figure class="frame" style="--ar:4/5" data-cms="portrait">
+          <div class="ph"><span>Portrait of Garth · 4:5</span></div>
+          <figcaption class="frame-no">Self, [year]</figcaption>
+        </figure>
+      </div>
+      <div class="about-text">
+        <p class="meta">About</p>
+        <h2 data-cms="aboutHeading">Hi, I’m Garth</h2>
+        <div class="prose" data-cms="about">
+          <p>[Paragraph one: who Garth is, where they’re based, how they got into photography and filmmaking. Two or three warm, first-person sentences.]</p>
+          <p>[Paragraph two: what Garth loves to shoot, how they work with people on set, and what clients can expect. Keep it short and personal.]</p>
+        </div>
+        <dl class="facts" data-cms="facts">
+          <div><dt>Based in</dt><dd>[City]</dd></div>
+          <div><dt>Shooting since</dt><dd>[Year]</dd></div>
+          <div><dt>Usually carrying</dt><dd>[Camera / lens]</dd></div>
+          <div><dt>Available for</dt><dd>[Sports, interviews, film, music videos]</dd></div>
+        </dl>
+
+        <div class="contact-sheet" aria-label="Behind the scenes" data-cms="bts">
+          <figure class="frame" style="--ar:3/2"><div class="ph"><span>BTS 1</span></div></figure>
+          <figure class="frame" style="--ar:3/2"><div class="ph"><span>BTS 2</span></div></figure>
+          <figure class="frame" style="--ar:3/2"><div class="ph"><span>BTS 3</span></div></figure>
+          <figure class="frame" style="--ar:3/2"><div class="ph"><span>BTS 4</span></div></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="words" id="words">
+      <p class="meta">Kind words</p>
+      <div class="quotes" id="quotes" data-cms="testimonials">
+        <blockquote class="quote is-active">
+          <p>“[Testimonial one. What it was like to work with Garth, and how the photos turned out.]”</p>
+          <footer>[Client name] · [Music video]</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“[Testimonial two. A short, specific moment from the shoot works best.]”</p>
+          <footer>[Client name] · [Sports coverage]</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“[Testimonial three. Maybe from an interview or film client this time.]”</p>
+          <footer>[Client name] · [Interview series]</footer>
+        </blockquote>
+      </div>
+      <div class="quote-dots" id="quoteDots" role="tablist" aria-label="Choose testimonial"></div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="contact-head">
+        <p class="meta">Contact</p>
+        <h2>Let’s make<br>something</h2>
+        <a class="big-mail" id="email" href="mailto:hello@garthbetts.com" data-cms="email">hello@garthbetts.com</a>
+        <ul class="socials" id="socials" data-cms="socials">
+          <li><a href="https://instagram.com/[handle]" rel="noopener">Instagram</a></li>
+          <li><a href="https://linkedin.com/in/[handle]" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <form class="form" id="contactForm" novalidate>
+        <label>
+          <span>Your name</span>
+          <input name="name" type="text" autocomplete="name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input name="email" type="email" autocomplete="email" required>
+        </label>
+        <fieldset class="chips" id="kindChips">
+          <legend>What are you after?</legend>
+          <label><input type="radio" name="kind" value="Sports" checked><span>Sports</span></label>
+          <label><input type="radio" name="kind" value="Interview"><span>Interview</span></label>
+          <label><input type="radio" name="kind" value="Film"><span>Film</span></label>
+          <label><input type="radio" name="kind" value="Music video"><span>Music video</span></label>
+          <label><input type="radio" name="kind" value="Something else"><span>Something else</span></label>
+        </fieldset>
+        <label>
+          <span>Tell me about it</span>
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send message</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Garth Betts</span>
+    <span class="meta">Frame 36 of 36</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Viewer">
+    <button class="lb-close" type="button" data-lb="close" aria-label="Close">Close</button>
+    <button class="lb-nav lb-prev" type="button" data-lb="prev" aria-label="Previous image">←</button>
+    <figure class="lb-figure">
+      <div class="lb-media" id="lbMedia"></div>
+      <figcaption>
+        <span class="lb-count" id="lbCount"></span>
+        <strong id="lbTitle"></strong>
+        <span id="lbDesc"></span>
+        <dl class="lb-details" id="lbDetails"></dl>
+      </figcaption>
+    </figure>
+    <button class="lb-nav lb-next" type="button" data-lb="next" aria-label="Next image">→</button>
+  </dialog>
+
+  <!-- Floating preview for the index list (pointer devices only) -->
+  <div class="peek" id="peek" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

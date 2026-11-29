@@ -1,0 +1,3 @@
+# The Sanity Studio is hosted by Sanity (npm run deploy in /studio), not on Vercel.
+studio
+*.md
